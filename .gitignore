@@ -1,0 +1,13 @@
+# Ignore large AI models and engine files
+engine/llama.cpp/
+engine/models/
+
+# Ignore cache and temporary files
+__pycache__/
+*.pyc
+
+# Ignore personal local settings and history
+chat_history.json
+settings.json
+Models/
+*.gguf
